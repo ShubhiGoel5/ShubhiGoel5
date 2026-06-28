@@ -126,7 +126,7 @@ Regularly adding new projects spanning ML, applied AI, and product work — chec
 ### 📫 Let's Connect
 
 <a href="https://www.linkedin.com/in/shubhi-goel-8aaa5a28a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:shubhigoel5405@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
 
