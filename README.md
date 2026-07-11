@@ -113,6 +113,10 @@ Regularly adding new projects spanning ML, applied AI, and product work — chec
 <img src="https://github-readme-stats.vercel.app/api?username=ShubhiGoel5&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=EC4899" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShubhiGoel5&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=EC4899" height="165"/>
 
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=ShubhiGoel5&label=Profile%20Views&color=8B5CF6&style=for-the-badge" />
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShubhiGoel5&bg_color=0D1117&color=8B5CF6&line=EC4899&point=ffffff&hide_border=true&area=true" width="95%"/>
 
 </div>
