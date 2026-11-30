@@ -19,7 +19,7 @@
 
 ### 👋 About Me
 
-I'm a third-year **Electronics & Instrumentation Engineering** student at **Thapar Institute of Engineering and Technology**, interested in the space where hardware-grade rigor meets applied AI and product thinking. I've interned at **DRDO** and the **Airports Authority of India**, and I'm currently exploring roles across AI/ML engineering, product, and business analysis.
+I'm a fourth-year **Electronics & Instrumentation Engineering** student at **Thapar Institute of Engineering and Technology**, interested in the space where hardware-grade rigor meets applied AI and product thinking. I've interned at **DRDO** and the **Airports Authority of India**, and I'm currently exploring roles across AI/ML engineering, product, and business analysis.
 
 ```python
 shubhi = {
