@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:EC4899&height=220&section=header&text=Shubhi%20Goel&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=35&animation=fadeIn&desc=Electronics%20and%20Instrumentation%20Engineer%20%E2%80%A2%20AI%20ML%20and%20Product&descAlign=50&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Building+with+ML%2C+LLMs+%26+data;Third-year+EIE+%40+TIET+Punjab;DRDO+%2B+AAI+intern+%E2%80%A2+Always+shipping" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Building+with+ML%2C+LLMs+%26+data;Fourth-year+EIE+%40+TIET+Punjab;DRDO+%2B+AAI+intern+%E2%80%A2+Always+shipping" alt="Typing SVG" />
 
 <br/>
 
